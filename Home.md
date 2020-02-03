@@ -1,1 +1,1 @@
-Welcome to the FormuLog wiki! Here you can find documentation for the FormuLog language.
+Welcome to the Formulog wiki! There's nothing here, but you can find Formulog documentation in the `docs/` folder of the repository.
